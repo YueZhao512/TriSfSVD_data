@@ -1,0 +1,4 @@
+"method","key","p","structure","missing_rate","seed","input","estimated_clusters","level","relevance","recovery","fscore","legacy_rule_fscore"
+"funCC","p60_overlap_mr40_rep001",60,"overlap",0.4,1,"provided",5,"sample",0.392277056277056,0.462464294585196,0.424488956641954,0.424488956641954
+"funCC","p60_overlap_mr40_rep001",60,"overlap",0.4,1,"provided",5,"feature",0.208571428571429,0.22202380952381,0.215087483707887,0.215087483707887
+"funCC","p60_overlap_mr40_rep001",60,"overlap",0.4,1,"provided",5,"bicluster",0.0761209270469433,0.0966812188846576,0.0851779238024234,0.0851779238024234

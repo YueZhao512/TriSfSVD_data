@@ -1,0 +1,4 @@
+"method","p","structure","missing_rate","input","level","n","mean_fscore","sd_fscore","median_fscore","mean_legacy_rule_fscore"
+"funCC",60,"overlap",0.4,"provided","sample",1,0.424488956641954,NA,0.424488956641954,0.424488956641954
+"funCC",60,"overlap",0.4,"provided","feature",1,0.215087483707887,NA,0.215087483707887,0.215087483707887
+"funCC",60,"overlap",0.4,"provided","bicluster",1,0.0851779238024234,NA,0.0851779238024234,0.0851779238024234

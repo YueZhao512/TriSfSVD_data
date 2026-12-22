@@ -1,0 +1,7 @@
+*.rds -text -diff
+*.RData -text -diff
+*.tar.gz -text -diff
+*.jar -text -diff
+*.xlsx -text -diff
+*.pdf -text -diff
+*.png -text -diff

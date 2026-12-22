@@ -1,0 +1,17 @@
+{
+  "sparse_cp_bic.m": {
+    "source": "https://web.archive.org/web/20170803083439id_/http://www.stat.rice.edu/~gallen/software/sparse_hopca/sparse_cp_bic.m",
+    "original": "http://www.stat.rice.edu/~gallen/software/sparse_hopca/sparse_cp_bic.m",
+    "bytes": 3799,
+    "sha256": "cf90bb0b4b52b82bdb8624b54d06e3f4e151ead828cacc2eeaed5616129903e4"
+  },
+  "soft_thr.m": {
+    "source": "https://web.archive.org/web/20140321035358id_/http://www.stat.rice.edu/~gallen/software/sgpca/soft_thr.m",
+    "original": "http://www.stat.rice.edu/~gallen/software/sgpca/soft_thr.m",
+    "sha256": "24a5d25aa7ec421442d5e2f2d35502ddf5fcc72495f9c61b773dfee7221261de"
+  },
+  "tensor_toolbox-v3.8.tar.gz": {
+    "source": "https://gitlab.com/tensors/tensor_toolbox/-/archive/v3.8/tensor_toolbox-v3.8.tar.gz",
+    "sha256": "cb0fa6e858bc363714a56a468e29b9d66fe8a4e4e14b4c24ffdfdd700f53c8ea"
+  }
+}
